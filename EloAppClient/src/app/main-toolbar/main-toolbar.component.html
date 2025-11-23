@@ -1,0 +1,22 @@
+<mat-toolbar>
+  <button mat-icon-button aria-label="Example icon-button with menu icon">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <span>League Manager</span>
+  <mat-select
+    class="league-select"
+    (selectionChange)="onSelectedLeagueChange($event)"
+    [value]="selectedLeagueId"
+  >
+    @for (league of leagues; track league.leagueId) {
+    <mat-option [value]="league.leagueId"> {{ league.name }} </mat-option>
+    }
+  </mat-select>
+  <span class="toolbar-spacer"></span>
+  <button mat-icon-button aria-label="Example icon-button with heart icon">
+    <mat-icon>favorite</mat-icon>
+  </button>
+  <button mat-icon-button aria-label="Example icon-button with share icon">
+    <mat-icon>share</mat-icon>
+  </button>
+</mat-toolbar>

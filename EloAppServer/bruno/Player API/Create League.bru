@@ -1,0 +1,18 @@
+meta {
+  name: Create League
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3500/league
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Test League",
+    "gameName": "Super Smash Brothers: Ultimate"
+  }
+}
